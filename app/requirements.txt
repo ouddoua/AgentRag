@@ -1,0 +1,12 @@
+pymupdf
+fastapi
+uvicorn
+faiss-cpu
+pymupdf
+sentence-transformers
+transformers
+huggingface_hub
+typer
+httpx
+torch
+tiny-agents
